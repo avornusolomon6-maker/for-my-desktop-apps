@@ -1,11 +1,11 @@
    {
      "bin": {"Intrasem": "jdeploy-bundle/jdeploy.js"},
      "author": "",
-     "description": "Updated Intrasem School Admin app for clinical practical examinations",
+     "description": "Intrasem School Admin app for clinical practical examinations",
      "main": "index.js",
      "preferGlobal": true,
      "repository": "https://github.com/avornusolomon6-maker/for-my-desktop-apps",
-     "version": "1.0.2",
+     "version": "1.0.3",
      "jdeploy": {
        "jdk": false,
        "generateLegacyBundles": false,
