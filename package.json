@@ -5,7 +5,7 @@
      "main": "index.js",
      "preferGlobal": true,
      "repository": "https://github.com/avornusolomon6-maker/for-my-desktop-apps",
-     "version": "1.0.4",
+     "version": "1.0.5",
      "jdeploy": {
        "jdk": false,
        "generateLegacyBundles": false,
